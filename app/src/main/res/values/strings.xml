@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Android Login App</string>
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="username_hint">Nombre de usuario</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="login_button">Iniciar Sesión</string>
+    <string name="grid_title">Grid Principal</string>
+    <string name="profile_title">Mi Perfil</string>
+    <string name="menu_grid">Grid</string>
+    <string name="menu_profile">Perfil</string>
+    <string name="logout">Cerrar Sesión</string>
+    <string name="error_invalid_credentials">Credenciales inválidas</string>
+    <string name="error_empty_fields">Todos los campos son requeridos</string>
+</resources>
